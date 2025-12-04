@@ -1,0 +1,78 @@
+#cult_contener {
+    display: flex;
+    flex-direction: column;
+    background-color: #d1d4d4; 
+    width: fit-content;
+    padding: 20px;
+    align-items: center;
+    border-radius: 15px;
+    margin: 15px auto;
+    box-shadow: 1px 6px 15px rgba(0,0,0,0.5);
+    margin-top: 60px;
+}
+
+.cult_row {
+    display: flex;
+    justify-content: center;
+    margin: 5px 0;
+}
+
+.cult_row button {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    margin: 5px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    transition: all 0.2s ease;
+}
+
+
+
+.btn-clear {
+    background-color: #d1d4d4; 
+    background-color: #878787; 
+    color: #fff;
+}
+
+
+
+
+
+
+
+.btn-op {
+    background-color: #ffb6c1; 
+    color: #3e3b3b;
+}
+
+
+.cult_row button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+
+.cult_row button:active {
+    filter: brightness(0.9);
+    transform: translateY(1px);
+}
+
+
+#display_area {
+    background-color: #ffffff;
+    height: 70px;
+    width: 93%;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 32px; 
+    font-weight: bold;
+    text-align: left;
+    box-shadow: inset 0 3px 6px rgba(0,0,0,0.1);
+    color: #222;
+    overflow-x: auto;
+}
